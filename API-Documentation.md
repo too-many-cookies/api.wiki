@@ -41,3 +41,26 @@ Response
 ]
 
 ```
+
+Request
+```bash
+curl https://api.tmcgroup.site/v1/classes
+```
+
+Response
+```json
+{
+    "message": [
+        {
+            "class_id": 1,
+            "name": "Odd Number Students",
+            "class_code": "ODDS-1357",
+            "class_section_number": 1,
+            "student_signin_count": null,
+            "total_student_count": null
+        }
+    ]
+}
+```
+
+
