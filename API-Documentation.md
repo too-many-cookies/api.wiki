@@ -44,6 +44,7 @@ Response
 ]
 
 ```
+
 ## Get professors active classes
 ```GET /v1/classes```
 ### Note - professor ID must be passed in the body of the request as professorID
@@ -71,4 +72,27 @@ Response
 }
 ```
 
+## Get class by ID
+```GET /v1/classes/:classID```
+### Note - professor ID must be passed in the body of the request as professorID
+Returns information about a specific class
+
+Request
+```bash
+curl https://api.tmcgroup.site/v1/classes/:classID
+```
+
+Response
+```json
+{
+    "message": {
+        "class_id": 1,
+        "name": "Odd Number Students",
+        "class_code": "ODDS-1357",
+        "class_section_number": 1,
+        "student_signin_count": null,
+        "total_student_count": null
+    }
+}
+```
 
