@@ -16,6 +16,9 @@ Response
 {
 }
 ```
+## Get Students by class ID
+```GET /v1/students/:classID```
+Returns the information of all students enrolled in a class section
 
 Request
 ```bash
@@ -41,11 +44,13 @@ Response
 ]
 
 ```
-
+## Get professors active classes
+```GET /v1/classes```
+### Note - professor ID must be passed in the body of the request as professorID
+Returns a list of currently active classes for a professor
 
 Request
 ```bash
-#Note - professor ID must be passed in the body of the request as professorID
 curl https://api.tmcgroup.site/v1/classes
 ```
 
