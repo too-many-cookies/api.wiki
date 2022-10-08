@@ -45,9 +45,10 @@ Response
 
 Request
 ```bash
+#Note - professor ID must be passed in the body of the request as professorID
 curl https://api.tmcgroup.site/v1/classes
 ```
-Note - professor ID must be passed in the body of the request as professorID
+
 
 Response
 ```json
