@@ -133,3 +133,24 @@ Response
     }
 }
 ```
+
+## Get failed and total logins by class
+```GET /v1/logins/:classID```
+### Note - An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise information for the last 5 days will be returned
+
+Gets the total number of successful logins and failed logins per class
+
+Request
+```bash
+curl -H "Content-Type: multipart/form-data" -d 'classID: 1' https://api.tmcgroup.site/v1/logins
+```
+
+Response
+```json
+{
+    "message": {
+        "successful": 2,
+        "failed": 2
+    }
+}
+```
