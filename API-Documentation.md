@@ -128,8 +128,32 @@ Response
 ```json
 {
     "message": {
-        "successful": 4,
-        "failed": 4
+        "totals": {
+            "successful": 4,
+            "failed": 4
+        },
+        "days": [
+            {
+                "day": "2022-10-09",
+                "succesful": 2,
+                "failed": 1
+            },
+            {
+                "day": "2022-10-10",
+                "succesful": 0,
+                "failed": 1
+            },
+            {
+                "day": "2022-10-08",
+                "succesful": 1,
+                "failed": 1
+            },
+            {
+                "day": "2022-10-07",
+                "succesful": 1,
+                "failed": 1
+            }
+        ]
     }
 }
 ```
