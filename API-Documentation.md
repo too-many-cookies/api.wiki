@@ -52,7 +52,7 @@ Returns a list of currently active classes for a professor
 
 Request
 ```bash
-curl https://api.tmcgroup.site/v1/classes
+curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/classes
 ```
 
 
@@ -79,7 +79,7 @@ Returns information about a specific class
 
 Request
 ```bash
-curl https://api.tmcgroup.site/v1/classes/:classID
+curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/classes/:classID
 ```
 
 Response
@@ -96,3 +96,24 @@ Response
 }
 ```
 
+## Get both total successful logins and total failed logins
+```GET /v1/logins```
+### Note - Professor ID must be passed in the body of the request as "professorID"
+### Note - An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise information for the last 5 days will be returned
+
+Gets the total number of successful logins and failed logins
+
+Request
+```bash
+curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/logins
+```
+
+Response
+```json
+{
+    "message": {
+        "successful": 4,
+        "failed": 4
+    }
+}
+```
