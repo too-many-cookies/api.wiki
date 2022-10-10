@@ -153,6 +153,64 @@ Response
                 "succesful": 1,
                 "failed": 1
             }
+        ],
+        "recent": [
+            {
+                "log_id": 17,
+                "username": "kv3479",
+                "successful": "Y",
+                "student_id": 1,
+                "timestamp": "2022-10-09T04:00:00.000Z"
+            },
+            {
+                "log_id": 18,
+                "username": "kv3479",
+                "successful": "N",
+                "student_id": 1,
+                "timestamp": "2022-10-10T04:00:00.000Z"
+            },
+            {
+                "log_id": 19,
+                "username": "bp1923",
+                "successful": "Y",
+                "student_id": 2,
+                "timestamp": "2022-10-08T04:00:00.000Z"
+            },
+            {
+                "log_id": 20,
+                "username": "bp1923",
+                "successful": "N",
+                "student_id": 2,
+                "timestamp": "2022-10-09T04:00:00.000Z"
+            },
+            {
+                "log_id": 21,
+                "username": "gl6382",
+                "successful": "Y",
+                "student_id": 3,
+                "timestamp": "2022-10-07T04:00:00.000Z"
+            },
+            {
+                "log_id": 22,
+                "username": "gl6382",
+                "successful": "N",
+                "student_id": 3,
+                "timestamp": "2022-10-07T04:00:00.000Z"
+            },
+            {
+                "log_id": 23,
+                "username": "dm3227",
+                "successful": "Y",
+                "student_id": 4,
+                "timestamp": "2022-10-09T04:00:00.000Z"
+            },
+            {
+                "log_id": 24,
+                "username": "dm3227",
+                "successful": "N",
+                "student_id": 4,
+                "timestamp": "2022-10-08T04:00:00.000Z"
+            }
         ]
     }
 }
@@ -192,6 +250,28 @@ Response
                 "day": "2022-10-07",
                 "succesful": 1,
                 "failed": 1
+            }
+        ],
+        "recent": [
+            {
+                "successful": "Y",
+                "username": "kv3479",
+                "timestamp": "2022-10-09T04:00:00.000Z"
+            },
+            {
+                "successful": "N",
+                "username": "kv3479",
+                "timestamp": "2022-10-10T04:00:00.000Z"
+            },
+            {
+                "successful": "Y",
+                "username": "gl6382",
+                "timestamp": "2022-10-07T04:00:00.000Z"
+            },
+            {
+                "successful": "N",
+                "username": "gl6382",
+                "timestamp": "2022-10-07T04:00:00.000Z"
             }
         ]
     }
