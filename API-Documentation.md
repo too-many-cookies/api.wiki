@@ -16,6 +16,22 @@ Response
 {
 }
 ```
+## Server health check
+```GET /v1/healthz```
+
+Check the status of the server
+
+Request
+```bash
+curl https://api.tmcgroup.site/v1/healthz
+```
+
+Response
+```json
+{
+    "message": "OK"
+}
+```
 ## Get Students by class ID
 ```GET /v1/students/:classID```
 Returns the information of all students enrolled in a class section
