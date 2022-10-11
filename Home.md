@@ -1,4 +1,4 @@
-# Endpoint Documentation
+# API v1 Documentation
 
 Our v1 endpoints and how to make use of them!
 
