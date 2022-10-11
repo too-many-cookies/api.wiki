@@ -1,49 +1,40 @@
 # Endpoint Documentation
 
-
-## Sample Endpoint
-```GET /v1/endpoint```
-
-Write a brief explanation of what this endpoint does
-
-Request
-```bash
-curl https://api.tmcgroup.site/v1/endpoint
-```
-
-Response
-```json
-{
-}
-```
 ## Server health check
+
 ```GET /v1/healthz```
 
 Check the status of the server
 
-Request
+### Request
+
 ```bash
 curl https://api.tmcgroup.site/v1/healthz
 ```
 
-Response
+### Response
+
 ```json
 {
     "message": "OK"
 }
 ```
+
 ## Get Students by class ID
+
 ```GET /v1/students/:classID```
+
 Returns the information of all students enrolled in a class section
 
-Request
+### Request
+
 ```bash
 curl https://api.tmcgroup.site/v1/students/:classID
 ```
 
-Response
-```json
+### Response
 
+```json
 [
     {
      "name":"Wally Vaughan",
@@ -62,17 +53,19 @@ Response
 ```
 
 ## Get professors active classes
-```GET /v1/classes```
-### Note - professor ID must be passed in the body of the request as professorID
-Returns a list of currently active classes for a professor
 
-Request
+```GET /v1/classes```
+
+**Note:** professor ID must be passed in the body of the request as `professorID` returns a list of currently active classes for a professor.
+
+### Request
+
 ```bash
 curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/classes
 ```
 
+### Response
 
-Response
 ```json
 {
     "message": [
@@ -89,16 +82,18 @@ Response
 ```
 
 ## Get class by ID
-```GET /v1/classes/:classID```
-### Note - professor ID must be passed in the body of the request as professorID
-Returns information about a specific class
 
-Request
+```GET /v1/classes/:classID```
+**Note:** professor ID must be passed in the body of the request as `professorID` returns information about a specific class.
+
+### Request
+
 ```bash
 curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/classes/:classID
 ```
 
-Response
+### Response
+
 ```json
 {
     "message": {
@@ -113,18 +108,23 @@ Response
 ```
 
 ## Get both total successful logins and total failed logins
+
 ```GET /v1/logins```
-### Note - Professor ID must be passed in the body of the request as "professorID"
-### Note - An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise information for the last 5 days will be returned
+
+**Note:** Professor ID must be passed in the body of the request as `professorID`.
+**Note:** An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise, information for the last 5 days will be returned.
+
 
 Gets the total number of successful logins and failed logins
 
-Request
+### Request
+
 ```bash
 curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/logins
 ```
 
-Response
+### Response
+
 ```json
 {
     "message": {
@@ -217,17 +217,22 @@ Response
 ```
 
 ## Get failed and total logins by class
+
 ```GET /v1/logins/:classID```
-### Note - An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise information for the last 5 days will be returned
+
+**Note:** An array of dates (yyyy-mm-dd) can be sent in the request body as `dates` for specific data collection. Otherwise, information for the last 5 days will be returned.
+
 
 Gets the total number of successful logins and failed logins per class
 
-Request
+### Request
+
 ```bash
 curl https://api.tmcgroup.site/v1/logins/:classID
 ```
 
-Response
+### Response
+
 ```json
 {
     "message": {
