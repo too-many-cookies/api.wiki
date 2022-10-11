@@ -1,5 +1,7 @@
 # Endpoint Documentation
 
+Our v1 endpoints and how to make use of them!
+
 ## Server health check
 
 ```GET /v1/healthz```
