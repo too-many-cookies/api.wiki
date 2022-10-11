@@ -68,7 +68,7 @@ Returns a list of currently active classes for a professor
 
 Request
 ```bash
-curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/classes
+curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/classes
 ```
 
 
@@ -95,7 +95,7 @@ Returns information about a specific class
 
 Request
 ```bash
-curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/classes/:classID
+curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/classes/:classID
 ```
 
 Response
@@ -121,7 +121,7 @@ Gets the total number of successful logins and failed logins
 
 Request
 ```bash
-curl -H "Content-Type: multipart/form-data" -d 'professerID: 1' https://api.tmcgroup.site/v1/logins
+curl -H "Content-Type: application/json" --request GET -d '{"professorID": 1}' https://api.tmcgroup.site/v1/logins
 ```
 
 Response
@@ -224,7 +224,7 @@ Gets the total number of successful logins and failed logins per class
 
 Request
 ```bash
-curl -H "Content-Type: multipart/form-data" -d 'classID: 1' https://api.tmcgroup.site/v1/logins
+curl https://api.tmcgroup.site/v1/logins/:classID
 ```
 
 Response
