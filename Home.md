@@ -11,7 +11,7 @@ Check the status of the server
 ### Request
 
 ```bash
-curl --request POST https://api.tmcgroup.site/v1/healthz
+curl https://api.tmcgroup.site/v1/healthz
 ```
 
 ### Response
