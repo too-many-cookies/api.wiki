@@ -30,7 +30,7 @@ Returns the username and id of the user if successful
 ### Request
 
 ```bash
-curl -H "Content-Type: application/json" -d '{"username": "cbbics", "password": "student"}' 
+curl -H "Content-Type: application/json" -d '{"username": "cbbics", "password": "student"}' https://api.tmcgroup.site/v1/login
 ```
 
 
