@@ -11,7 +11,7 @@ Check the status of the server
 ### Request
 
 ```bash
-curl https://api.tmcgroup.site/v1/healthz
+curl --request POST https://api.tmcgroup.site/v1/healthz
 ```
 
 ### Response
@@ -53,7 +53,7 @@ Returns the information of all students enrolled in a class section
 ### Request
 
 ```bash
-curl https://api.tmcgroup.site/v1/students/:classID
+curl --request POST https://api.tmcgroup.site/v1/students/:classID
 ```
 
 ### Response
@@ -252,7 +252,7 @@ Gets the total number of successful logins and failed logins per class
 ### Request
 
 ```bash
-curl https://api.tmcgroup.site/v1/logins/:classID
+curl --request POST https://api.tmcgroup.site/v1/logins/:classID
 ```
 
 ### Response
