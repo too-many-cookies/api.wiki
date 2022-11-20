@@ -293,46 +293,106 @@ curl --request POST https://api.tmcgroup.site/v1/logins/:classID
 {
     "message": {
         "totals": {
-            "successful": 2,
-            "failed": 2
+            "successful": 7,
+            "failed": 3
         },
         "days": [
             {
-                "day": "2022-10-09",
-                "succesful": 1,
+                "day": "2022-11-16",
+                "successful": 2,
+                "failed": 1
+            },
+            {
+                "day": "2022-11-17",
+                "successful": 2,
                 "failed": 0
             },
             {
-                "day": "2022-10-10",
-                "succesful": 0,
-                "failed": 1
+                "day": "2022-11-18",
+                "successful": 1,
+                "failed": 2
             },
             {
-                "day": "2022-10-07",
-                "succesful": 1,
-                "failed": 1
+                "day": "2022-11-19",
+                "successful": 0,
+                "failed": 0
+            },
+            {
+                "day": "2022-11-20",
+                "successful": 2,
+                "failed": 0
             }
         ],
         "recent": [
             {
+                "log_id": 14,
+                "username": "sw3377",
                 "successful": "Y",
-                "username": "kv3479",
-                "timestamp": "2022-10-09T04:00:00.000Z"
+                "student_id": 29,
+                "timestamp": "2022-11-16T14:30:37.000Z"
             },
             {
+                "log_id": 24,
+                "username": "sh1938",
                 "successful": "N",
-                "username": "kv3479",
-                "timestamp": "2022-10-10T04:00:00.000Z"
+                "student_id": 14,
+                "timestamp": "2022-11-18T03:26:25.000Z"
             },
             {
+                "log_id": 28,
+                "username": "kc3456",
                 "successful": "Y",
-                "username": "gl6382",
-                "timestamp": "2022-10-07T04:00:00.000Z"
+                "student_id": 20,
+                "timestamp": "2022-11-20T07:02:34.000Z"
             },
             {
+                "log_id": 30,
+                "username": "rb5565",
+                "successful": "Y",
+                "student_id": 21,
+                "timestamp": "2022-11-17T21:24:32.000Z"
+            },
+            {
+                "log_id": 35,
+                "username": "rr2234",
                 "successful": "N",
-                "username": "gl6382",
-                "timestamp": "2022-10-07T04:00:00.000Z"
+                "student_id": 11,
+                "timestamp": "2022-11-16T12:26:34.000Z"
+            },
+            {
+                "log_id": 37,
+                "username": "mn5466",
+                "successful": "Y",
+                "student_id": 12,
+                "timestamp": "2022-11-18T21:11:22.000Z"
+            },
+            {
+                "log_id": 49,
+                "username": "rs6644",
+                "successful": "Y",
+                "student_id": 18,
+                "timestamp": "2022-11-20T06:41:59.000Z"
+            },
+            {
+                "log_id": 51,
+                "username": "sh1938",
+                "successful": "Y",
+                "student_id": 14,
+                "timestamp": "2022-11-16T19:03:23.000Z"
+            },
+            {
+                "log_id": 54,
+                "username": "sw3377",
+                "successful": "Y",
+                "student_id": 29,
+                "timestamp": "2022-11-17T05:58:19.000Z"
+            },
+            {
+                "log_id": 60,
+                "username": "rb5565",
+                "successful": "N",
+                "student_id": 21,
+                "timestamp": "2022-11-18T14:58:56.000Z"
             }
         ]
     }
