@@ -533,3 +533,119 @@ curl --request POST https://api.tmcgroup.site/v1/admin/logins/
     }
 }
 ```
+
+## Get logins organized by class
+
+```POST /v1/classes/logins```
+
+**Note:** Professor ID must be passed in the body of the request as `professorID`.
+**Note:** An array of dates (yyyy-mm-dd) can be sent in the request body as "dates" for specific data collection. Otherwise, information for the last 5 days will be returned.
+
+Gets all logins for a professor's active classes. The logins organized by the classes they are associated with.
+
+### Request
+
+```bash
+curl -H "Content-Type: application/json" -d '{"professorID": 3}' https://api.tmcgroup.site/v1/classes/logins
+```
+
+### Response
+```json
+{
+    "message": [
+        {
+            "classSection": "ISTE.501.1",
+            "classId": 3,
+            "days": [
+                {
+                    "day": "2022-11-16",
+                    "successful": 2,
+                    "failed": 1
+                },
+                {
+                    "day": "2022-11-17",
+                    "successful": 2,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-18",
+                    "successful": 1,
+                    "failed": 2
+                },
+                {
+                    "day": "2022-11-19",
+                    "successful": 0,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-20",
+                    "successful": 2,
+                    "failed": 0
+                }
+            ]
+        },
+        {
+            "classSection": "ISTE.432.2",
+            "classId": 5,
+            "days": [
+                {
+                    "day": "2022-11-16",
+                    "successful": 1,
+                    "failed": 1
+                },
+                {
+                    "day": "2022-11-17",
+                    "successful": 2,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-18",
+                    "successful": 0,
+                    "failed": 1
+                },
+                {
+                    "day": "2022-11-19",
+                    "successful": 0,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-20",
+                    "successful": 2,
+                    "failed": 0
+                }
+            ]
+        },
+        {
+            "classSection": "ISTE.140.4",
+            "classId": 4,
+            "days": [
+                {
+                    "day": "2022-11-16",
+                    "successful": 1,
+                    "failed": 1
+                },
+                {
+                    "day": "2022-11-17",
+                    "successful": 2,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-18",
+                    "successful": 0,
+                    "failed": 1
+                },
+                {
+                    "day": "2022-11-19",
+                    "successful": 0,
+                    "failed": 0
+                },
+                {
+                    "day": "2022-11-20",
+                    "successful": 0,
+                    "failed": 0
+                }
+            ]
+        }
+    ]
+}
+```
