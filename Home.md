@@ -41,7 +41,7 @@ curl -H "Content-Type: application/json" -d '{"username": "cbbics", "password": 
         "user": "cbbics",
         "userId": 3,
         "admin": "N",
-        "active: "Y"
+        "active": "Y"
     }
 }
 ```
