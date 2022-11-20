@@ -59,20 +59,22 @@ curl --request POST https://api.tmcgroup.site/v1/students/:classID
 ### Response
 
 ```json
-[
-    {
-     "name":"Wally Vaughan",
-     "username":"wv4674",
-     "password_changed":null,
-     "last_sign_in":null
-    },
-    {
-     "name":"Katherine Vincent",
-     "username":"kv3479",
-     "password_changed":null,
-     "last_sign_in":null
-    }
-]
+{
+    "message": [
+        {
+         "name":"Wally Vaughan",
+         "username":"wv4674",
+         "password_changed":null,
+         "last_sign_in":null
+        },
+        {
+         "name":"Katherine Vincent",
+         "username":"kv3479",
+         "password_changed":null,
+         "last_sign_in":null
+        }
+    ]
+}
 
 ```
 
