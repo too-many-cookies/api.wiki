@@ -2,6 +2,8 @@
 
 Our v1 endpoints and how to make use of them!
 
+The API is built with Express, a web framework built on top of Node.js. Express provides mechanisms to handle different HTTP verbs at different URL paths, use ports for connecting to different services, and add middleware to process requests. We have leveraged Express to send and retrieve data to and from our MySql database.
+
 ## Server health check
 
 ```GET /v1/healthz```
