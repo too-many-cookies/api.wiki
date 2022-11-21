@@ -21,7 +21,24 @@ Once your environment variables are set up, start the server by running
 npm run start
 ```
 
-Information about specific endpoints can be found at [here]()
+Information about specific endpoints can be found [here](https://github.com/too-many-cookies/api/wiki/Endpoints).
+
+## Primary Dependencies
+
+### Body-parser
+Body-parser is a body parsing middleware for Node.js. It validates inputs from the front end before they are used by the API's handlers.
+
+### Dotenv
+Dotenv is used to load environment variable from .env files
+
+### Express
+Express is a Node.js web framework that handles routing.
+
+### Mysql2
+MySql2 is a MySql client for Node.js. It is used to connect to and perform queries on the operational analytics database.
+
+### Nodemon
+Nodemon automatically restarts the Node server when changes are made. It is used to aid in development.
 
 
 
