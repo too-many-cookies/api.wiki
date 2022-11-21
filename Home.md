@@ -167,7 +167,6 @@ curl --request POST https://api.tmcgroup.site/v1/admin/classes
 ## Get class by ID
 
 ```POST /v1/classes/:classID```
-**Note:** professor ID must be passed in the body of the request as `professorID` returns information about a specific class.
 
 ### Request
 
