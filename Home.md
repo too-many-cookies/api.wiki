@@ -16,6 +16,13 @@ Clone the repository and create a .env file in the project's root directory. The
 - DB_NAME: The name of the operational analytics database. Should be set to "operational_analytics"
 - USER: Your MySql username. Defaults to "root"
 
+Once your environment variables are set up, start the server by running 
+```bash
+npm run start
+```
+
+Information about specific endpoints can be found at [here]()
+
 
 
 
