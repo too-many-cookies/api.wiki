@@ -112,6 +112,58 @@ curl -H "Content-Type: application/json" -d '{"professorID": 1}' https://api.tmc
 }
 ```
 
+## Get all classes
+```POST /V1/admin/classes```
+
+Get all active classes
+
+### Request
+
+```bash
+curl --request POST https://api.tmcgroup.site/v1/admin/classes
+```
+
+### Response
+
+```json
+{
+    "message": [
+        {
+            "total_student_count": 5,
+            "class_id": 1,
+            "name": "Odd Number Students",
+            "class_code": "ODDS-1357",
+            "class_section_number": 1,
+            "students_instantiated": 0
+        },
+        {
+            "total_student_count": 24,
+            "class_id": 3,
+            "name": "Senior Project Development II",
+            "class_code": "ISTE-501",
+            "class_section_number": 1,
+            "students_instantiated": 0
+        },
+        {
+            "total_student_count": 24,
+            "class_id": 4,
+            "name": "Web & Mobile I",
+            "class_code": "ISTE-140",
+            "class_section_number": 4,
+            "students_instantiated": 0
+        },
+        {
+            "total_student_count": 22,
+            "class_id": 5,
+            "name": "Database Application Development",
+            "class_code": "ISTE-432",
+            "class_section_number": 2,
+            "students_instantiated": 0
+        }
+    ]
+}
+```
+
 ## Get class by ID
 
 ```POST /v1/classes/:classID```
