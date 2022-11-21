@@ -649,3 +649,103 @@ curl -H "Content-Type: application/json" -d '{"professorID": 3}' https://api.tmc
     ]
 }
 ```
+
+## Post user feedback
+
+```POST /v1/feedback```
+
+Sends user feedback to the database to be viewed by site admins
+
+### Request 
+```bash
+curl -H "Content-Type: application/json" -d '{"professorID": 3, "feedback": "this is test feedback"}' https://api.tmcgroup.site/v1/feedback
+```
+
+### Response
+```json
+{
+    "message": {
+        "fieldCount": 0,
+        "affectedRows": 1,
+        "insertId": 3,
+        "info": "",
+        "serverStatus": 2,
+        "warningStatus": 0
+    }
+}
+```
+
+## Get user feedback
+
+```GET /v1/feedback```
+
+Retrieves all user feedback
+
+### Request
+
+```bash
+curl --request GET https://api.tmcgroup.site/v1/feedback
+```
+
+### Response
+```json
+{
+    "message": [
+        {
+            "professor_id": 3,
+            "name": "Charles Border",
+            "feedback": "This site looks great!\n",
+            "timestamp": "2022-11-21T14:50:20.000Z"
+        },
+        {
+            "professor_id": 3,
+            "name": "Charles Border",
+            "feedback": "Keep up the good work",
+            "timestamp": "2022-11-21T14:53:09.000Z"
+        },
+        {
+            "professor_id": 1,
+            "name": "Ethan Ruszanowski",
+            "feedback": "This site is slow",
+            "timestamp": "2022-11-21T15:28:20.000Z"
+        }
+    ]
+}
+```
+
+## Get notifications
+
+```POST /v1/notifications```
+
+**Note:** Professor ID must be passed in the body of the request as `professorID`.
+
+Get all of a professor's unviewed notifications
+
+### Request
+
+```bash
+curl -H "Content-Type: application/json" -d '{"professorID": 3}' https://api.tmcgroup.site/v1/notifications
+```
+
+### Response
+
+```json
+{
+    "message": [
+        {
+            "username": "mn5466",
+            "date": "2022-11-17T00:00:00.000Z",
+            "failed_count": 4,
+            "sections": "ISTE.501.1, ISTE.501.1",
+            "read_flag": "N"
+        },
+        {
+            "username": "mn5466",
+            "date": "2022-11-17T00:00:00.000Z",
+            "failed_count": 5,
+            "sections": "ISTE.501.1",
+            "read_flag": "N"
+        }
+    ]
+}
+```
