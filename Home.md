@@ -7,6 +7,7 @@ The API is built with Express, a web framework built on top of Node.js. Express 
 In order to run the API locally, you must have MySql installed on your machine. It is also required that you have a copy of the Operational Analytics database. Information regarding the database can be found at the [Operational Analytics Database wiki](https://github.com/too-many-cookies/database/wiki).
 
 ## Getting Started
+**Note** - It is recommended that you follow our deployment guide found [here](), but if you'd just like to run the API separately, follow these directions
 Clone the repository and create a .env file in the project's root directory. The .env file should contain the following fields:
 
 - STATUS: "development" or "production"
